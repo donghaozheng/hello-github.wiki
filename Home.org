@@ -42,13 +42,11 @@ zram: Compressed RAM based block devices — The Linux Kernel documentation
 一个看似是系统问题的应用问题的解决过程_嵌入式Linux-CSDN博客
 AMS杀进程场景之汇总 - Gityuan博客 | 袁辉辉的技术博客
 研发管理部访问mgit资源群组清单 - 配置管理视界 - WeLink 知识
-Huawei | Don’t kill my app!
+ | Don’t kill my app!
 手机排行榜_V8_安兔兔AI跑分排行_安兔兔AI
 \\10.76.104.20\Software\清单\ 的索引
 ios的弹性、惯性和动画曲线 - 知乎
 荣耀DTS问题单刷单工具 - 博客 - WeLink 知识
-华为鸿蒙-我愿称之为最强后台！_哔哩哔哩_bilibili
-鲁大师测试HarmonyOS 2.0：应用恢复率高达95.45% 力压iOS - Huawei 华为 - cnBeta.COM
 usb debugging - How do I increase the size of logcat buffers? - Android Enthusiasts Stack Exchange
 Win10桌面点鼠标右键一直转圈的解决方法-百度经验
 Android之UiAutomator测试框架源码分析（第十篇：UiDevice中的等待功能分析）_王员外的博客-CSDN博客
@@ -235,71 +233,6 @@ STF 框架之 minicap 工具 · TesterHome
 STF之minicap - 知乎
 python+minicap的使用 - 梦中琴歌 - 博客园
 
-https://www.baidu.com/
-http://www.google.cn/
-http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform/performance_power/performance/tools
-http://yun.hihonor.com/eflow/form/detail?startWorkflowCode=TEST_123&return=%2Feflow%2Fapplication%2Fitanquanquanxian%2Fapplication-list%2FITSOC%3FparentId%3Dff8080817c88a75f017cc5891b1165c3%26code%3DITSOC%26openMode%26pcUrl%26queryCode%3D%26iframeAction%3Dadd
-http://mbs.hihonor.com/ndas/#!ndas/signed/notSignedAgreementList.html?agreementId=516
-https://w3.hihonor.com/kms/sys/attachment/sys_att_main/sysAttMain.do?method=view&fdId=184232ebad4f1949f95846e4c18947f0
-http://cmp.ipd.hihonor.com/view/#/group/index
-http://mda.hihonor.com/Windchill/app/#ptc1/tcomp/infoPage?oid=OR%3Awt.doc.WTDocument%3A14179044105&u8=1
-https://www.hihonor.com/cn/shop/member/enterprise?_t=1652412335594
-http://ipr.hihonor.com/patent/txn777777.do
-http://ione.ipd.hihonor.com/tcloud/main/#/req
-https://w3.hihonor.com/next/#/
-http://betaclub.hihonor.com/flight/platform/#/betaPending/betaNewQuestion
-http://betaclub.hihonor.com/flight/platform/#/quesDetail?quesId=2101773605
-https://dts.ipd.hihonor.com/DTSPortal/workspace
-http://codesearch.rnd.hihonor.com/#/codeSearch
-http://search.cde.hihonor.com/genericservice/search
-http://cida.ipd.hihonor.com/homepage
-http://engdesk.cde.hihonor.com/manager#/home/fontPage
-http://integrate-citutestdesk.rnd.hihonor.com/CituTestDeskCommon/login
-http://cmc.cloudartifact.dragon.tools.hihonor.com/artifactory/x-vmpplus-artifacts/vmp/beijing/
-http://times.ipd.hihonor.com/home
-https://hr.hihonor.com/shr/dynamic.do?uipk=shr.perself.homepage&inFrame=true&blank=true
-https://hr.hihonor.com/shr/dynamic.do?uipk=com.kingdee.shr.perfweb.app.perfportal.core&inFrame=true&fromHeader=true&serviceId=fUjSqQK1RouZaEJUI2jH5vI9KRA%3D
-http://erp.hihonor.com/?formId=pc_main_console
-http://gameperceptio.rnd.hihonor.com/gameperceptio/main
-https://analytics.zhihuiya.com/?errcode=39999
-http://10.114.70.28:82/performance/
-http://gitlab-y.ipd.hihonor.com/
-http://10.235.10.203/html/src/
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/2106
-http://10.235.200.130:8080/redmine/issues/741?tab=history
-http://10.235.200.130:8080/redmine/issues/2106
-http://10.235.200.130:8080/redmine/issues/419
-http://10.235.200.130:8080/redmine/projects/magic-ui-4-1
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/7655
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/10758
-http://ssreq.rnd.hihonor.com:8080/redmine/projects/magic-ui-6-0/issues/gantt?utf8=%E2%9C%93&set_filter=1&gantt=1&f%5B%5D=status_id&op%5Bstatus_id%5D=o&f%5B%5D=tracker_id&op%5Btracker_id%5D=%3D&v%5Btracker_id%5D%5B%5D=5&f%5B%5D=cf_42&op%5Bcf_42%5D=%3D&v%5Bcf_42%5D%5B%5D=OS+TDT-DFX&f%5B%5D=&query%5Bdraw_selected_columns%5D=0&query%5Bdraw_relations%5D=0&query%5Bdraw_relations%5D=1&query%5Bdraw_progress_line%5D=0&months=6&month=8&year=2021&zoom=2
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/8508
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/6827
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/16364
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/15769
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/17190
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/6926
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/11517
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/9907
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/8444
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/8983
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/10060
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/11196
-http://ssreq.rnd.hihonor.com:8080/redmine/issues/12133
-http://ssreq.rnd.hihonor.com:8080/redmine/projects/magic-ui-6-1/issues?utf8=%E2%9C%93&set_filter=1&sort=id%3Adesc&f%5B%5D=status_id&op%5Bstatus_id%5D=o&f%5B%5D=tracker_id&op%5Btracker_id%5D=%3D&v%5Btracker_id%5D%5B%5D=4&f%5B%5D=cf_42&op%5Bcf_42%5D=%3D&v%5Bcf_42%5D%5B%5D=OS+TDT-%E6%80%A7%E8%83%BD&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=parent&c%5B%5D=subject&c%5B%5D=cf_42&c%5B%5D=fixed_version&c%5B%5D=assigned_to&c%5B%5D=category&c%5B%5D=cf_7&group_by=&t%5B%5D=
-https://welink.huaweicloud.com/km/#/medium/cms/community/575369083643043840/blogs/593691611368251392?sid=575403948607778816
-http://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdTabId=17cef6eb5a1a19a94d5db1447a9accb6&fdId=17de662df17640b92e5d7a5485eab089&s_css=default
-https://welink.huaweicloud.com/km/#/medium/cms/community/563551670206750720/blogs/620708150274453504?sid=563551670290636800
-https://welink.huaweicloud.com/official-account/#/articles/91320?content_type=1
-https://welink.huaweicloud.com/km/#/medium/cms/community/565236235266723840/blogs?sid=565236235358998528
-https://welink.huaweicloud.com/km/#/medium/cms/community/555161414063378432/blogs/555212914466766848?sid=555161415392972800
-https://welink.huaweicloud.com/official-account/#/articles/90543?content_type=1
-https://welink.huaweicloud.com/km/#/medium/cms/home
-https://welink.huaweicloud.com/km/#/medium/cms/community/555161414063378432/blogs?sid=555161415392972800
-https://welink.huaweicloud.com/km/#/medium/cms/community/543135873454055424/blogs/558023304066142208?sid=543135873571495936
-https://welink.huaweicloud.com/km/#/medium/cms/community/565264947735465984/blogs/573311146955870208?sid=565264947827740672
-http://tsmp.ipd.hihonor.com/tsmp/#!har/home.html
-https://space.welink.huaweicloud.com/#teamspaceFile/1/290/10055944
 https://cloud.tencent.com/developer/article/1442444
 https://software.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/methodologies/top-down-microarchitecture-analysis-method.html
 https://blog.csdn.net/weixin_30235225/article/details/102054124
@@ -462,69 +395,12 @@ https://juejin.cn/post/6844903601060462605
 https://github.com/AirtestProject/Airtest/tree/master/airtest/core/android/static/stf_libs
 https://www.bankmycell.com/blog/smartphone-addiction/#chapter2
 https://apm.umeng.com/platform/5f6d566180455950e496e0e7/error_analysis/pa
-http://performance-desk.rnd.hihonor.com/protesterdesktop/?dXNlckluZm89eyJtb2RlbEluZm9zIjpbImNhbWVyYV9tZW1vcnkiLCJjYWNoZV9tb2RlbCIsImJhc2VfbGluZV9tYW5hZ2VyIiwiYmV0YV90ZXN0X21hbmFnZXIiLCJmcl9hbmRyb2lkX2V2YWx1YXRpb24iLCIwMW5ldF9ldmFsdWF0aW9uIiwiY2hpcF9vcGVuX3BkZl9ldmFsdWF0aW9uIiwiY29ubmVjdF9ldmFsdWF0aW9uIiwic21hbGxfd2hpdGVfZXZhbHVhdGlvbiIsImx1X2RhX3NoaV9ldmFsdWF0aW9uIiwibWlkX21vYmlsZV9ldmFsdWF0aW9uIiwiaW50ZWdyYXRlZF9yYXRlIiwiZHluYW1pY19zbW9vdGgiLCJhcHBfc3RhcnR1cCIsInJ1bl9zY29yZV9ldmFsdWF0aW9uIiwiZ2FtZV9zdGFydHVwIiwic3RhYmxlX3Ntb290aCIsImJvb3RfbWVtb3J5IiwiZmxpbmdfZnJhbWUiLCJzdXBlcl9hcHAiLCJrZWVwX2FsaXZlX21vZGVsIiwiY29tcG9uZW50X2R5bmFtaWMiLCJyYWRpb19iYXNlbGluZSIsInJlc2lkZW50X21lbW9yeSIsImR5bmFtaWNfa3BpIiwic3RhdGljX2twaSIsIm92ZXJhbGxfcmVwb3J0IiwicnVubmluZ19zY29yZSAiLCJ3cm9uZ19raWxsIiwiYmV0YV9xdWVzdGlvbiIsImFnaW5nX3Rlc3QgIiwiZHluYW1pY19tZW1vcnkgIiwiY29udGludWFsX3N0YXJ0aW5nIiwicGVyZm9ybWFuY2VfcGFub3JhbWEiLCJwZXJmb3JtYW5jZV9wYW5vcmFtYSJdLCJ3M0FjY291bnQiOiJkMDAwMTQwNTUifQ==#/
-http://ocean.hihonor.com/datalab#/
-http://ocean.hihonor.com/datalab/#/
-http://hummingbird.rnd.hihonor.com/hummingbird/main
-http://10.144.1.193/dubai_db_visual/index.php/main/index
-http://ocean.hihonor.com:48080/eventList?file_id=MagicUI5.0_MAIN_0&menuFlag=modifyDft&systemType=EMUI&firstLevelDirectory=MagicUI5.0&secondLevelDirectory=MAIN
-https://welink.huaweicloud.com/km/#/medium/cms/blogs/582349101770223616
-http://10.144.1.193/dubai_db_visual/index.php/main/dubai_db?json_file=__dubai_db_60b9e28fcbef8.json&file_name=__dubai_db_60b9e28e1adc3.db
-http://ocean.hihonor.com/aresOceanCom/#report=/APR/ThridAPP?menuid=apr_ThridApp&event_id=
-http://ocean.hihonor.com:48080/eventDetail?realm=902&file_id=MagicUI5.0_MAIN_0&systemType=EMUI&event_id=902010000&record_id=&merginFlag=0&version_num=202108180000&firstLevelDirectory=undefined&secondLevelDirectory=undefined&classification=%E5%BA%94%E7%94%A8%E4%B8%A2%E5%B8%A7
-http://ocean.hihonor.com:48080/eventList?file_id=MagicUI6.0_MAIN_0&menuFlag=modifyDft&systemType=EMUI&firstLevelDirectory=MagicUI6.0&secondLevelDirectory=MAIN
-https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=17f6c6cdc4479b91976413641a6ac582&s_css=default
 https://blog.csdn.net/pzm1993/article/details/77926373
 https://juejin.cn/post/7021082548985921567
 https://www.zhihu.com/question/291779390
-https://space.welink.huaweicloud.com/v/c8188621f4e3e8a652edbf917895d467?type=1
 https://source.android.google.cn/devices/graphics/tracing-win-transitions?hl=zh-cn
 http://cde.hihonor.com/versionManage/iteration?projectId=b68dc3cac01b4fd6aaabaeb5938177989820&tabIndex=b68dc3cac01b4fd6aaabaeb5938177989820
-https://space.welink.huaweicloud.com/v/4576bddb6d06e54525344b8be8bf254f?type=1
-https://space.welink.huaweicloud.com/v/2adc444184bf782b0a9cb42c858a9e6d?type=0
 https://www.latexlive.com/
-https://space.welink.huaweicloud.com/v/99cd387b7e6b88c2b4906faef591d9f4?type=1
-https://space.welink.huaweicloud.com/v/0f63c0937135a80f7db146de526a10a0?type=1
-https://space.welink.huaweicloud.com/v/b32fe0c9f71f587dcdc73ea2b3e74239?type=1
-https://space.welink.huaweicloud.com/v/85891eca778192263d6883df612f2aa0?type=1
-https://space.welink.huaweicloud.com/v/d06a577e45c28528a27d98e37f51d797?type=1
-https://space.welink.huaweicloud.com/v/bf3371222fd6fe41c80b5d4b8812c1fe?type=1
-https://space.welink.huaweicloud.com/v/c042298243afaedde18fbb5c29d7f762?type=1
-https://space.welink.huaweicloud.com/v/38cbb3367cbb239d92b348439f7bf5bb?type=0
-https://space.welink.huaweicloud.com/v/31ae7f427ad0cdfcdc15f7ccf0f0b39e?type=1
-https://space.welink.huaweicloud.com/v/b557ffc560bd15768e667e2c0575ebfd?type=1
-https://space.welink.huaweicloud.com/v/09541b6ca19207c76f0ac0819d593256?type=1
-https://space.welink.huaweicloud.com/v/9b7db499ab0c697561aa5c264e9d7b8c?type=1
-https://space.welink.huaweicloud.com/v/0d9e01fcd1fd25bd2d50d1c645255279?type=1
-https://space.welink.huaweicloud.com/v/ca149328e5a0478c60c5ee315256e03d?type=1
-https://space.welink.huaweicloud.com/v/137fef7ea1aa9b58637bf76317ee4dfc?type=1
-https://space.welink.huaweicloud.com/v/2e5e432144fff0c62df64122bf6b926a?type=1
-https://space.welink.huaweicloud.com/v/9de0e6ad5a2180b1f7f5e8518d23a6ba?type=1
-https://space.welink.huaweicloud.com/v/54c51d2121b2f9f81ece4a16bf0dad39?type=1
-https://space.welink.huaweicloud.com/v/e6d53a5c7ad59586de3a9af40c23b1ed?type=1
-https://space.welink.huaweicloud.com/v/de49d62ed6a8ae0dcd8942e865a8fe43?type=1
-https://space.welink.huaweicloud.com/v/1adf6ab0d5e922da42e0e31a7ab3c07e?type=1
-https://space.welink.huaweicloud.com/v/a83393973da658cc9923f235371ac0ce?type=1
-https://space.welink.huaweicloud.com/v/e46bcf52501cbbb0f8b528cd2b01ae6a?type=1
-https://space.welink.huaweicloud.com/v/6d599bc78017688753eb9fb2f9c860c7?type=1
-https://space.welink.huaweicloud.com/v/f4048b1285c2eb01cef4da2f275d8416?type=1
-https://space.welink.huaweicloud.com/v/980f42805e1e76d6bf5083d06af4be43?type=1
-https://space.welink.huaweicloud.com/v/44f9089c22509a1873ec0ad490367cfc?type=1
-https://space.welink.huaweicloud.com/v/6dfc7ce522fef6289f3fa30992c79245?type=1
-https://space.welink.huaweicloud.com/v/3a036e1cb45b2fa99b8a56dbfe131836?type=1
-https://space.welink.huaweicloud.com/v/b062f30106a31aa240c972a4ae6ccda3?type=1
-https://space.welink.huaweicloud.com/v/72894b9da3b128b0b9448ff05e42bce5?type=1
-https://space.welink.huaweicloud.com/v/3ef7117f3ff2a3e7f707aeb1b20621a2?type=1
-https://space.welink.huaweicloud.com/v/a7aaa04217948ac86395a37f8a39e9bd?type=1
-https://space.welink.huaweicloud.com/v/cc458e07ba3062de8eb7056579d6d840?type=1
-https://space.welink.huaweicloud.com/v/990f31c9807722fb4cea29d2f94a1fcc?type=1
-https://space.welink.huaweicloud.com/v/48324a8753fc8e8a9350051e8f34e4e7?type=1
-https://space.welink.huaweicloud.com/v/e141a033904eb29aa45880e49e85e6ac?type=1
-https://space.welink.huaweicloud.com/v/631a25d0a1044a6833dfb18521a8a14f?type=1
-https://space.welink.huaweicloud.com/v/5ba16c95e158c18e5c0048266f9c0724?type=1
-https://space.welink.huaweicloud.com/v/acb23c468d9667a97084da232e885825?type=1
-https://space.welink.huaweicloud.com/v/11f3b6326d3c1d6262af9b13c114a280?type=1
-https://space.welink.huaweicloud.com/v/e89278ee80525fa310e6525f866f4ace?type=1
 https://w3c.github.io/perf-timing-primer/
 https://ahrefs.com/blog/zh/core-web-vitals/
 https://blog.csdn.net/wy5761/article/details/39522237
