@@ -69,7 +69,6 @@ GitHub - google/perfetto: Performance instrumentation and tracing for Android, L
 Groups · OSChipPlatform · GitLab
 Tools
 Perfetto UI
-Perfetto UI_honor
 Perfetto - System profiling, app tracing and trace analysis
 Gitblit
 edge://tracing
@@ -244,7 +243,7 @@ https://source.android.google.cn/devices/graphics?hl=zh-cn
 https://blog.csdn.net/weixin_34041003/article/details/91430203
 https://vulkan-tutorial.com/
 https://cloud.tencent.com/developer/article/1353112
-https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdTabId=17c33bb87130752c7d2c3394740acd1a&fdId=651512809305550848&s_css=default
+method=view&fdTabId=17c33bb87130752c7d2c3394740acd1a&fdId=651512809305550848&s_css=default
 https://blog.csdn.net/don_chiang709/article/details/92628623
 http://qinms.com/webapp/curvefit/cf.aspx
 https://www.xiazaiba.com/dl/1292.html
@@ -257,7 +256,6 @@ https://www.jianshu.com/p/ee027ed53724
 http://10.235.10.203:4000/chapter1/
 https://www.kernel.org/doc/html/v5.3/admin-guide/blockdev/zram.html
 https://blog.csdn.net/weixin_42390946/article/details/112984623
-http://rnd-digital.heds.hihonor.com/datamanager/index.html#/post/index/971?id=971
 https://linus.blog.csdn.net/article/details/100570446?utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-baidujs-2.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-baidujs-2.nonecase
 http://gityuan.com/2016/04/23/kill_process_case/
 https://dontkillmyapp.com/huawei
@@ -271,7 +269,6 @@ https://jingyan.baidu.com/article/3ea514893ea86612e61bba86.html
 https://blog.csdn.net/cadi2011/article/details/106057387
 https://blog.csdn.net/feelabclihu/article/details/111714164
 https://androidperformance.com/2019/10/22/Android-Choreographer/
-http://mgit-tm.ipd.hihonor.com/#/c/507007/
 https://stackoverflow.com/questions/3873659/android-how-can-i-get-the-current-foreground-activity-from-a-service
 https://www.mydrivers.com/zhuanti/tianti/01/
 https://github.com/DeviceFarmer/minicap/issues/41
@@ -279,16 +276,12 @@ https://github.com/DeviceFarmer/minicap
 https://github.com/DeviceFarmer
 http://androidxref.com/
 https://github.com/android
-http://mgit-tm.rnd.hihonor.com/#/q/status:open
 http://10.235.129.112:8080/#/q/status:open
-http://peksvn01.rnd.hihonor.com:6801/svn/XProject/
 http://10.235.129.112:8080/#/admin/projects/?filter=perf_incu
 http://10.114.70.28:82/
 https://github.com/google/perfetto
 http://10.163.66.83:82/
-http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform
 https://ui.perfetto.dev/#!/
-http://perfetto.rnd.hihonor.com/
 https://perfetto.dev/
 http://10.114.157.208:10101/
 edge://tracing/
@@ -304,7 +297,6 @@ https://github.com/Cartucho/android-touch-record-replay
 https://github.com/tyaoytao/AutoAndroid
 https://github.com/zhao8445/PerfCat
 https://baijiahao.baidu.com/s?id=1665933096817235451&wfr=spider&for=pc
-http://scmp-endecryption.rnd.hihonor.com:8086/html/src/
 https://perfetto.dev/docs/analysis/trace-processor
 https://www.cnblogs.com/hogwarts/p/15984676.html
 https://www.site24x7.com/learn/linux/uptime.html#:~:text=Introduction%20to%20Linux%20Uptime%201%20Using%20the%20uptime,need%20for%20tracking%20%2Fproc%2Fuptime%20...%204%20Conclusion%20
@@ -313,7 +305,6 @@ https://www.cnblogs.com/zzcperf/p/14008147.html
 https://github.com/microsoft/SARA
 https://www.msra.cn/zh-cn/news/features/sara
 https://blog.csdn.net/zuoyu55/article/details/7712214
-http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform/performance_power/performance/perfbee/perfbee
 https://pythonspot.com/pyqt5-signals-and-slots/
 https://pythonspot.com/pyqt5/
 https://blog.csdn.net/qq_39295354/article/details/104036697
@@ -327,7 +318,6 @@ https://wiki.wxpython.org/Another%20tutorial%20%28Phoenix%29
 https://github.com/wxFormBuilder/wxFormBuilder/releases
 https://www.eefocus.com/embedded/460693
 https://www.imooc.com/article/37019
-http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform/performance_power/performance/tools/perfbee2
 https://blog.csdn.net/qq_37887537/article/details/95589262
 https://perfdog.qq.com/article_detail?id=10081&issue_id=0&plat_id=1
 https://perfdog.qq.com/article_detail?id=10162&issue_id=0&plat_id=1
@@ -338,11 +328,8 @@ https://www.mit.edu/afs.new/sipb/project/android/docs/reference/android/opengl/G
 https://blog.csdn.net/u013135085/article/details/81287292
 https://blog.csdn.net/TuGeLe/article/details/79199119?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-1-79199119-blog-53736431.pc_relevant_default&spm=1001.2101.3001.4242.2&utm_relevant_index=4
 https://blog.csdn.net/TuGeLe/article/details/79199161
-http://w3.hihonor.com/kms/sns/ispace/sns_ispace_message/snsIspaceMessage.do?method=viewDetail&fdId=17d2c9e54502c0fe02cd0fb446e93602
 https://zhuanlan.zhihu.com/p/142792393
-http://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=17fdfbe3dab953ee207371947709ac86
 https://perfetto.dev/docs/data-sources/frametimeline
-https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=182e8830c57f98bb158677b48e6ac8e6
 https://www.zhihu.com/question/376587381
 https://www.zhihu.com/question/431138856
 https://tesseract-ocr.github.io/tessdoc/Home.html
@@ -367,7 +354,6 @@ http://www.uml.org.cn/test/202003181.asp
 https://zhuanlan.zhihu.com/p/44864987
 https://blog.csdn.net/was172/article/details/99705855
 https://github.com/Genymobile/scrcpy
-http://gitlab-y.ipd.hihonor.com/z00013389/performance_Beta/-/issues
 https://blog.csdn.net/yeshennet/article/details/78667777
 https://cn.bing.com/search?q=Bugly&cvid=28f21f2ef2b2450aaf30242d2ed5953f&aqs=edge..69i57j0l6.3664j0j4&pglt=2081&FORM=ANAB01&PC=U531
 https://zetcode.com/gui/pyqt5/
@@ -383,7 +369,6 @@ https://blog.csdn.net/pzm1993/article/details/77926373
 https://juejin.cn/post/7021082548985921567
 https://www.zhihu.com/question/291779390
 https://source.android.google.cn/devices/graphics/tracing-win-transitions?hl=zh-cn
-http://cde.hihonor.com/versionManage/iteration?projectId=b68dc3cac01b4fd6aaabaeb5938177989820&tabIndex=b68dc3cac01b4fd6aaabaeb5938177989820
 https://www.latexlive.com/
 https://w3c.github.io/perf-timing-primer/
 https://ahrefs.com/blog/zh/core-web-vitals/
@@ -426,5 +411,3 @@ https://wccftech.com/iphone-xs-a12-bionic-as-fast-as-desktop-computer/
 https://testerhome.com/topics/3115
 https://zhuanlan.zhihu.com/p/110572476
 https://www.cnblogs.com/qiangayz/p/9580389.html
-https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=17d5bdcdd496673d0ed06c44feb8dc5d
-https://w3.hihonor.com/kms/sys/attachment/sys_att_main/sysAttMain.do?method=view&fdId=17d69d8d8963219751850f347fabac83
