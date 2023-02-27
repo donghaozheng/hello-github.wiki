@@ -27,36 +27,29 @@ linux FIO命令详解(一)：磁盘IO测试工具 fio (并简要介绍iostat工�
 在线曲线拟合神器_村美小站
 Wiz为知个人知识管理旧版下载-Wiz为知个人知识管理历史版本下载地址-下载吧
 100+经典Java面试题及答案解析 - _eve - 博客园
-[工具]Systrace日志文件解压工具 - 性能之巅 - WeLink 知识
+[工具]Systrace日志文件解压工具 - 性能之巅 
 骁龙888性能分析：翻车！_哔哩哔哩 (゜-゜)つロ 干杯~-bilibili
 Samsung Galaxy S21 Ultra 5G - Full phone specifications
 实测表明Exynos 2100版Galaxy S21 Ultra较骁龙888机型更具优势|Galaxy S21|SoC|骁龙888_新浪科技_新浪网
-【萌新】perfetto的使用 - 博客 - WeLink 知识
+【萌新】perfetto的使用 - 博客 
 ActivityManager: Killing *pid + 包名*: excessive cpu 21890 during 300019 dur=45344791 limit=2_Venus 的博客-CSDN博客
 AMS checkExcessivePowerUsageLocked 杀进程分析 - 简书
 1. 解决性能问题有什么挑战 · GitBook
 zram: Compressed RAM based block devices — The Linux Kernel documentation
 【转】[译] zram.txt_weixin_42390946的博客-CSDN博客
-[原创]使用Heapprofd分析NativeHeap内存使用 - 性能之巅 - WeLink 知识
+[原创]使用Heapprofd分析NativeHeap内存使用 - 性能之巅 
 动效责任领域
 一个看似是系统问题的应用问题的解决过程_嵌入式Linux-CSDN博客
 AMS杀进程场景之汇总 - Gityuan博客 | 袁辉辉的技术博客
-研发管理部访问mgit资源群组清单 - 配置管理视界 - WeLink 知识
- | Don’t kill my app!
-手机排行榜_V8_安兔兔AI跑分排行_安兔兔AI
-\\10.76.104.20\Software\清单\ 的索引
 ios的弹性、惯性和动画曲线 - 知乎
-荣耀DTS问题单刷单工具 - 博客 - WeLink 知识
 usb debugging - How do I increase the size of logcat buffers? - Android Enthusiasts Stack Exchange
 Win10桌面点鼠标右键一直转圈的解决方法-百度经验
 Android之UiAutomator测试框架源码分析（第十篇：UiDevice中的等待功能分析）_王员外的博客-CSDN博客
 Linux Kernel Utilization Clamping简介_内核工匠-CSDN博客
-【搬迁快讯】第四期：车辆入园篇 - WeLink 知识
-反编译APK获取源码指导 - 软件测试社区 - WeLink 知识
+反编译APK获取源码指导 - 软件测试社区 
 Android 基于 Choreographer 的渲染机制详解 · Android Performance
 Change I3abd732c: TicketNo: AR000FPSMG Description: a tool to show sched information | mgit-tm.ipd Code Review
 Android: How can I get the current foreground activity (from a service)? - Stack Overflow
-case30001：Office365操作指南集合 - 办公支持（今日22:00后停止新建） - WeLink 知识
 手机CPU性能天梯图
 src/svn
 where is minicap.so for android sdk 33? · Issue #41 · DeviceFarmer/minicap
@@ -256,38 +249,30 @@ https://blog.csdn.net/don_chiang709/article/details/92628623
 http://qinms.com/webapp/curvefit/cf.aspx
 https://www.xiazaiba.com/dl/1292.html
 https://www.cnblogs.com/pureEve/p/6546280.html
-https://welink.huaweicloud.com/km/#/medium/cms/community/564911092606722048/blogs/567871070388903936?sid=564911092690608128
 https://www.bilibili.com/video/BV1Et4y1r7Eu?p=1&share_medium=android&share_plat=android&share_source=COPY&share_tag=s_i&timestamp=1610081635&unique_k=UiqOVD
 https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php
 http://finance.sina.com.cn/tech/2021-01-22/doc-ikftpnny0624224.shtml
-https://welink.huaweicloud.com/km/#/medium/cms/blogs/585968019896930304
 https://blog.csdn.net/qq_27061049/article/details/91393270
 https://www.jianshu.com/p/ee027ed53724
 http://10.235.10.203:4000/chapter1/
 https://www.kernel.org/doc/html/v5.3/admin-guide/blockdev/zram.html
 https://blog.csdn.net/weixin_42390946/article/details/112984623
-https://welink.huaweicloud.com/km/#/medium/cms/community/564911092606722048/blogs?sid=564911092690608128&categoryid=45252&pid=0
 http://rnd-digital.heds.hihonor.com/datamanager/index.html#/post/index/971?id=971
 https://linus.blog.csdn.net/article/details/100570446?utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-baidujs-2.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-baidujs-2.nonecase
 http://gityuan.com/2016/04/23/kill_process_case/
-https://welink.huaweicloud.com/km/#/medium/cms/community/575369083643043840/blogs/585988180825546752?sid=575369083747901440
 https://dontkillmyapp.com/huawei
 http://www.antutu.com/ranking/rank3.htm
 file://10.76.104.20/Software/%E6%B8%85%E5%8D%95/
 https://zhuanlan.zhihu.com/p/20031427?columnSlug=cheerfox#!
-https://welink.huaweicloud.com/km/#/medium/cms/blogs/576203527598592000
 https://www.bilibili.com/video/BV1j54y157F2?p=1&share_medium=android&share_plat=android&share_source=COPY&share_tag=s_i&timestamp=1622985167&unique_k=2nhLpk
 https://www.cnbeta.com/articles/tech/1136147.htm
 https://android.stackexchange.com/questions/17572/how-do-i-increase-the-size-of-logcat-buffers
 https://jingyan.baidu.com/article/3ea514893ea86612e61bba86.html
 https://blog.csdn.net/cadi2011/article/details/106057387
 https://blog.csdn.net/feelabclihu/article/details/111714164
-https://welink.huaweicloud.com/official-account/#/articles/690958?content_type=1&amp;code=($code)
-https://welink.huaweicloud.com/km/#/medium/cms/community/565236235266723840/blogs/588910426154586112
 https://androidperformance.com/2019/10/22/Android-Choreographer/
 http://mgit-tm.ipd.hihonor.com/#/c/507007/
 https://stackoverflow.com/questions/3873659/android-how-can-i-get-the-current-foreground-activity-from-a-service
-https://welink.huaweicloud.com/km/#/medium/cms/community/543135873454055424/blogs/566433295659720704?sid=566429340984709120
 https://www.mydrivers.com/zhuanti/tianti/01/
 https://github.com/DeviceFarmer/minicap/issues/41
 https://github.com/DeviceFarmer/minicap
@@ -360,7 +345,6 @@ https://perfetto.dev/docs/data-sources/frametimeline
 https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=182e8830c57f98bb158677b48e6ac8e6
 https://www.zhihu.com/question/376587381
 https://www.zhihu.com/question/431138856
-https://space.welink.huaweicloud.com/v/2a84a4bf80945219fd7826b0404450a2?type=1
 https://tesseract-ocr.github.io/tessdoc/Home.html
 https://digi.bib.uni-mannheim.de/tesseract/
 https://github.com/UB-Mannheim/tesseract/wiki
