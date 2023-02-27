@@ -1,0 +1,632 @@
+CPU/GPU
+从上到下的系统架构分析方法 - Intel PMU - 云+社区 - 腾讯云
+Top-down Microarchitecture Analysis Method
+深入浅出计算机组成原理：GPU（上）-为什么玩游戏需要使用GPU？（第30讲）_weixin_30235225的博客-CSDN博客
+深入浅出计算机组成原理：GPU（下）-为什么深度学习需要使用GPU？（第31讲）..._weixin_30235225的博客-CSDN博客
+WALT（Window Assisted Load Tracking）学习 - Sugars_DJ - 博客园
+cpufreq schedutil原理剖析_内核工匠-CSDN博客
+CPU负载均衡之WALT学习_And乔的博客-CSDN博客_walt 调度
+Memory
+m-ios
+No pressure, Mon! Handling low memory conditions in iOS and Mavericks
+m-android
+Scudo Allocator - 知乎
+Linux Pressure Stall Information (PSI) by Example - Unixism
+ZRAM总结 · GitBook
+(3条消息) Linux 内存性能检测工具_u013934107的博客-CSDN博客_linux内存速度测试
+Graphics
+Android P 图形显示系统（八） SurfaceFlinger合成流程(三) - 简书
+硬件小知识：光线追踪细分类 哪个没用？
+图形  |  Android 开源项目  |  Android Open Source Project
+深入理解贝塞尔曲线_weixin_34041003的博客-CSDN博客
+Introduction - Vulkan Tutorial
+iOS界面渲染流程分析 - 云+社区 - 腾讯云
+Misc
+office365激活操作指导“不显示许可时间和未授权都可以解决”（离岸合作方无office激活码不适用）
+linux FIO命令详解(一)：磁盘IO测试工具 fio (并简要介绍iostat工具)_Yannick Jiang 的专栏-CSDN博客_fio
+在线曲线拟合神器_村美小站
+Wiz为知个人知识管理旧版下载-Wiz为知个人知识管理历史版本下载地址-下载吧
+100+经典Java面试题及答案解析 - _eve - 博客园
+[工具]Systrace日志文件解压工具 - 性能之巅 - WeLink 知识
+骁龙888性能分析：翻车！_哔哩哔哩 (゜-゜)つロ 干杯~-bilibili
+Samsung Galaxy S21 Ultra 5G - Full phone specifications
+实测表明Exynos 2100版Galaxy S21 Ultra较骁龙888机型更具优势|Galaxy S21|SoC|骁龙888_新浪科技_新浪网
+【萌新】perfetto的使用 - 博客 - WeLink 知识
+ActivityManager: Killing *pid + 包名*: excessive cpu 21890 during 300019 dur=45344791 limit=2_Venus 的博客-CSDN博客
+AMS checkExcessivePowerUsageLocked 杀进程分析 - 简书
+1. 解决性能问题有什么挑战 · GitBook
+zram: Compressed RAM based block devices — The Linux Kernel documentation
+【转】[译] zram.txt_weixin_42390946的博客-CSDN博客
+[原创]使用Heapprofd分析NativeHeap内存使用 - 性能之巅 - WeLink 知识
+动效责任领域
+一个看似是系统问题的应用问题的解决过程_嵌入式Linux-CSDN博客
+AMS杀进程场景之汇总 - Gityuan博客 | 袁辉辉的技术博客
+研发管理部访问mgit资源群组清单 - 配置管理视界 - WeLink 知识
+Huawei | Don’t kill my app!
+手机排行榜_V8_安兔兔AI跑分排行_安兔兔AI
+\\10.76.104.20\Software\清单\ 的索引
+ios的弹性、惯性和动画曲线 - 知乎
+荣耀DTS问题单刷单工具 - 博客 - WeLink 知识
+华为鸿蒙-我愿称之为最强后台！_哔哩哔哩_bilibili
+鲁大师测试HarmonyOS 2.0：应用恢复率高达95.45% 力压iOS - Huawei 华为 - cnBeta.COM
+usb debugging - How do I increase the size of logcat buffers? - Android Enthusiasts Stack Exchange
+Win10桌面点鼠标右键一直转圈的解决方法-百度经验
+Android之UiAutomator测试框架源码分析（第十篇：UiDevice中的等待功能分析）_王员外的博客-CSDN博客
+Linux Kernel Utilization Clamping简介_内核工匠-CSDN博客
+【搬迁快讯】第四期：车辆入园篇 - WeLink 知识
+反编译APK获取源码指导 - 软件测试社区 - WeLink 知识
+Android 基于 Choreographer 的渲染机制详解 · Android Performance
+Change I3abd732c: TicketNo: AR000FPSMG Description: a tool to show sched information | mgit-tm.ipd Code Review
+Android: How can I get the current foreground activity (from a service)? - Stack Overflow
+case30001：Office365操作指南集合 - 办公支持（今日22:00后停止新建） - WeLink 知识
+手机CPU性能天梯图
+src/svn
+where is minicap.so for android sdk 33? · Issue #41 · DeviceFarmer/minicap
+DeviceFarmer/minicap: Stream real-time screen capture data out of Android devices.
+Device Farmer
+DeviceCode2.0
+AndroidXRef
+DeviceCode
+Android · GitHub
+mgit-tm.rnd
+status:open | 10.235 Code Review
+XProject - Revision 3623: /
+perf_incubator
+GitLab.Corp
+GitHub - google/perfetto: Performance instrumentation and tracing for Android, Linux and Chrome (read-only mirror of https://android.googlesource.com/platform/external/perfetto/)
+性能测试git
+Groups · OSChipPlatform · GitLab
+Tools
+Perfetto UI
+Perfetto UI_honor
+Perfetto - System profiling, app tracing and trace analysis
+Gitblit
+edge://tracing
+亿图脑图MindMaster - 在线思维导图
+PerfDog | 移动全平台性能测试分析专家
+APP&游戏PerfDog卡顿Jank定义、原理、卡顿率(Stutter)定义及影响 - 教程文章 - 时代Java，与您同行！
+FigmaChina
+donghaozheng的团队 - 摹客
+新项目 - 摹客RP
+[067]perfetto进阶使用 - 简书
+Performance - MAD Skills - YouTube
+GitHub - Cartucho/android-touch-record-replay: How to record and replay touchscreen events on an Android device.
+GitHub - tyaoytao/AutoAndroid: 手机APP性能测试自动化工具
+GitHub - zhao8445/PerfCat: 手机安卓性能测试自动化工具
+Python数据可视化：PyQt与ECharts的完美结合方案
+Configure Encryption
+Trace Processor - Perfetto Tracing Docs
+perfbee
+基于 Scrcpy 的远程调试方案，补齐 STF 短板！ - 霍格沃兹测试开发学社 - 博客园
+Introduction to Linux uptime: Site24x7
+理解安卓系统的三个时间 - 简书
+[Android systrace系列] systrace时间戳与手机时间的对应关系 - zzc1024 - 博客园
+GitHub - Cartucho/android-touch-record-replay: How to record and replay touchscreen events on an Android device.
+GitHub - microsoft/SARA: Record-and-replay tools are indispensable for quality assurance of mobile applications. However, by conducting an empirical study of various existing tools in industrial settings, researchers have concluded that no existing tools under evaluation are sufficient for industrial applications. In this project, we present a record-and-replay tool called SARA towards bridging the gap and targeting a wide adoption.
+智能高效、跨设备支持，安卓应用自动测试工具SARA现已开源
+安卓自动化测试工具MonkeyRunner之录制回放_zuoyu55的专栏-CSDN博客
+GitHub - tyaoytao/AutoAndroid: 手机APP性能测试自动化工具
+GitHub - zhao8445/PerfCat: 手机安卓性能测试自动化工具
+Projects · LAB_SW_TEST / OSChipPlatform / Performance_Power / performance / PerfBee / perfbee · GitLab
+PyQt5 signals and slots - Python Tutorial
+PyQT5 - Python Tutorial
+QT之QDockWidget使用详解_yunke120的博客-CSDN博客_qdockwidget
+(2条消息) PyQt5布局管理之QGridLayout（三）_jia666666的博客-CSDN博客_pyqt5 qgridlayout
+Python SQLite BLOB to Insert and Retrieve file and images
+Python SQLite Using sqlite3 module
+Python UUID Module to Generate Universally Unique Identifiers [Guide]
+用第三方库 (surface_stats_collector.py) 获取 AndroidFPS 过程分析 · TesterHome
+AnotherTutorial - wxPyWiki
+Another tutorial (Phoenix) - wxPyWiki
+Releases · wxFormBuilder/wxFormBuilder · GitHub
+极易上手的可视化wxPython GUI构建工具(wxFormBuilder)-嵌入式系统-与非网
+Python图形界面开发—wxPython库的布局管理及页面切换_慕课手记
+Details · LAB_SW_TEST / OSChipPlatform / Performance_Power / performance / tools / Perfbee2 · GitLab
+(5条消息) wxPython使用AuiNotebook布局的基础教程_more_HH-CSDN博客
+技术
+测试框架
+PerfDog | 移动全平台性能测试分析专家
+PerfDog | 移动全平台性能测试分析专家
+Appium 简明教程_擒贼先擒王的博客-CSDN博客_appium教程
+Android自动化测试入门(三)Espresso - 知乎
+各种view
+Android使用被动刷新SurfaceView_Android 《开发》的博客-CSDN博客
+GLSurfaceView - Android SDK | Android Developers
+Android笔记 自定义View（七）：Canvas使用之绘制文字_Washinton_767010951的博客-CSDN博客
+android SurfaceView 详解_TuGeLe的博客-CSDN博客_android surfaceview详解
+Android GLSurfaceView详解_TuGeLe的博客-CSDN博客_glsurfaceview
+trace/perfetto
+[Android systrace系列] systrace时间戳与手机时间的对应关系 - zzc1024 - 博客园
+perfetto_ion问题
+Android Systrace 基础知识(4) - SystemServer 解读 - 知乎
+超大systrace或perfetto的查看方法
+Android Jank detection with FrameTimeline - Perfetto Tracing Docs
+sys文件解压工具（功能：解压sys+在ftrace中添加故障标记时间戳）
+VR
+VR设备能在十年内发展成熟吗？ - 知乎
+为什么VR视频的清晰度不高？ - 知乎
+图象识别
+荣耀 产品（手机平板）整机性能体验测试标准V1.0.xlsx
+Tesseract User Manual | tessdoc
+Index of /tesseract
+Home · UB-Mannheim/tesseract Wiki · GitHub
+Downloads | tessdoc
+内核测试
+linux调度压力测试,Linux性能优化（二）——sysbench压力测试工具_各自安好吧的博客-CSDN博客
+使用 eBPF 扩展内核  |  Android 开源项目  |  Android Open Source Project
+Linux eBPF Tracing Tools
+Android 操作系统核心主题  |  Android 开源项目  |  Android Open Source Project
+BY林子 - 所有文章 - BY林子
+[069]PLL_CLK引发的降帧问题 - 简书
+Jank卡顿及stutter卡顿率说明 - 腾讯WeTest，您的质量守护专家
+Microbenchmark  |  Android 开发者  |  Android Developers
+对您的应用进行基准测试  |  Android 开发者  |  Android Developers
+Android系统优化的那10年
+【教程】中国气象数据网气象数据下载_哔哩哔哩_bilibili
+通过“microbenchmark”解谜GPU的微架构_积小流哥的博客-CSDN博客
+Android profile-guided dex2oat_hl09083253cy的博客-CSDN博客
+几斤几两？华为鸿蒙系统动画超细解析（对比iOS/MIUI）【STRAY】_哔哩哔哩_bilibili
+解析 Totoro 无侵入、全场景截图及图像技术体系-测试
+Android P——LockFreeAnimation - 知乎
+(11条消息) scrcpy——Android投屏神器(使用教程)_星辰大海-CSDN博客_scrcpy
+GitHub - Genymobile/scrcpy: Display and control your Android device
+Issues · zhuyong 00013389 / 北京项目_Beta问题分析 · GitLab
+android 自动化测试检测弹窗或蒙层_yeshen.org-CSDN博客
+Bugly - 国际版 Bing
+PyQt5 tutorial - learn GUI programming with Python and PyQt5
+「置顶」Android 性能优化必知必会 · Android Performance
+HarmonyOS应用开发-服务开发-测试-测试标准-性能测试
+App流畅度优化：利用字节码插桩实现一个快速排查高耗时方法的工具 - 掘金
+GitHub - zhengcx/MethodTraceMan: 用于快速找到高耗时方法，定位解决Android App卡顿问题。通过gradle plugin+ASM实现可配置范围的方法插桩来统计所有方法的耗时，并提供友好的界面展示，支持耗时筛选、线程筛选、方法名筛选等。(A Tool for Discovering High Time-consuming Methods for Android App)
+Android 流畅度检测原理简析 - 掘金
+Airtest/airtest/core/android/static/stf_libs at master · AirtestProject/Airtest · GitHub
+50+ Smartphone Addiction Statistics & Cell Phone Usage (2022)
+大数据雷达
+友盟+ 应用性能监控平台 U-APM
+性能看板
+统一数据查询平台
+统一数据查询平台
+HummingBird System
+DUBAI.db可视化网站
+编码管理
+ocean大数据网站 FAQ - 博客 - WeLink 知识
+DUBAI.db可视化网站 - 88YITjpao$EJsrJnSOuY9pOdmX0EUMMGL4cdjB46Axo=
+APR稳定性
+编码详情管理
+编码管理
+magicui7.0
+Magic OS 7.0相关信息
+(11条消息) Android动画之Interpolator(插值器)_M-Ellen的博客-CSDN博客_android interpolator
+Android WMS动画系统初探(一) - 掘金
+为什么 iOS 的过渡动画看起来很舒服？ - 知乎
+动效和流畅性专项-V0.1-20220125.xlsx
+跟踪窗口转换  |  Android 开源项目  |  Android Open Source Project
+iOne-产品需求管理
+CDE
+在线Excel
+2023性能测试体系v1.0.xlsx
+09-ANN-故障机分析汇报模板V2.2-性能.xlsx
+在线LaTeX公式编辑器-编辑器
+7.0测试黑花闪测试问题跟踪.xlsx
+大内存诉求收集.xlsx
+徐梦遥11.28.xlsx
+内存场景化测试设计v1.0.xlsx
+2022年周末加班收集v1.0.xlsx
+舆情工单nps等问题场景梳理.xlsx
+09-SHF-故障机分析汇报模板V2.2-性能.xlsx
+【模板】2023年参加外部展会相关预算申报.xlsx
+AI预加载特性事务跟踪.xlsx
+magicOS7.0发布.xlsx
+PGT总体测试策略_V0.1--软件相关.xlsx
+7.0 性能BETA问题单.xlsx
+解决方案测试部重点工作计划（对齐能力路标）-20220718(1).xlsx
+竞争力场景测试设计.xlsx
+鸿蒙对比测试-经典用例--因子测试-0827.xlsx
+7.0 性能BETA问题单及大数据分析.xlsx
+整机性能体验测试报告模板v0.4.xlsx
+场景化因子性能测试设计v1.0.xlsx
+性能公关事项跟踪.xlsx
+FRI-TR4A-性能领域测试报告(例行更新).xlsx
+荣耀 产品（手机平板）整机性能体验测试标准_海外用例指标梳理.xlsx
+荣耀 产品（手机平板）整机性能体验测试标准V1.0_归档.xlsx
+荣耀 产品（手机平板）整机性能体验测试标准V1.0.xlsx
+解决方案测试部重点工作计划（对齐能力路标）-2022.xlsx
+SDY-AN00 6.1.0.105性能数据汇总.xlsx
+8550芯片适配相关领域需求汇总.xlsx
+MagicUI解决方案特性在各产品落地情况v1.0 汇总.xlsx
+响应时延人因标准建设.xlsx
+Magic4NPS改进问题跟踪 软件性能.xlsm
+导入专项质量标准.xlsx
+Magico OS用户场景体验测试策略&方案.xlsx
+内容加载跟踪表.xlsx
+MagicOS 7.0 测试设计计划.xlsx
+性能全景图---6.0.1SHF测试.xlsx
+大桌面流畅验收梳理.xlsx
+MagicUI7.0故障树-V1.1 - svn (多设备协同).xlsx
+MagicOS 7.0特性树v1.0.xlsx
+动效和流畅性专项-7.0SR对应及进展.xlsx
+性能功耗重点工作-0223-V1.3.xlsx
+折叠屏特有性能测试梳理v1.0.xlsx
+MagicOS7.0解决方案测试风险跟踪.xlsx
+软件测试部重点工作计划里程碑-2022年.xlsx
+性能全景图---持续更新.xlsx
+动效和流畅性专项-V1.4.xlsx
+H5测试
+A Primer for Web Performance Timing APIs
+什么是 Core Web Vitals（核心页面指标）以及如何改进它们
+pcap2har_行云_的博客-CSDN博客
+Android tcpdump TCP 抓包 - 简书
+Linux系统 tcpdump 抓包命令使用教程 - 知乎
+iOS app启动时间获取与计算方法_On_OneKing的博客-CSDN博客_ios 获取应用初始化时间
+Automate the Conversion from Python2 to Python3 - GeeksforGeeks
+HTTP Archive Viewer 2.0.17
+HAR Viewer | Software is hard
+tcpdump Binary Downloads (64 Bit) | Android tcpdump
+tcpdump Binary Downloads (32 Bit) | Android tcpdump
+性能优化——window.performance监测载入白屏时间 - 掘金
+Android：一个实用的WebView浏览网页，可直接使用 - 简书
+addyosmani/timing.js: Navigation Timing API measurement helpers
+使用WebView监控网页加载状况，PerformanceMonitor，WebViewClient生命周期 - s_x_q - 博客园
+WebViewClient  |  Android Developers
+从0到1：打造移动端H5性能测试平台 - 腾讯云开发者社区-腾讯云
+WebView性能、体验分析与优化 - 美团技术团队
+使用Navigation timing api测试android webview性能_Cloud_Huan的博客-CSDN博客
+移动 H5 性能测试平台解决方案 - 掘金
+2022年周末加班收集v1.0.xlsx
+IOS
+Windows上实现iOS APP自动化测试：tidevice + WDA + facebook-wda / appium_测试开发小记的博客-CSDN博客_tidevices wda断开
+Show touch points | Apple iPad Forum 🍎
+quicktime - Enable touch indicator for iOS app demo video recording - Ask Different
+How to show touches on iOS Device | by Milan Panchal | Mac O’Clock | Medium
+iPhone开发者选项 - 简书
+硬货来啦！！使用纯 python 实现 Instruments 协议，跨平台 (win,mac,linux) 获取 iOS 性能数据 · TesterHome
+Track CPU core and thread use - Instruments Help
+Xcode 12 Release Notes | Apple Developer Documentation
+Apple Developer Forums
+xctrace(1)
+深入 iOS 触摸事件捕获 - 知乎
+XCTrace实现iOS启动时间自动化 - 简书
+iOS开发系列--触摸事件、手势识别、摇晃事件、耳机线控 - yangykaifa - 博客园
+iOS触摸事件处理详解 - 简书
+Xcode Instruments的使用 - 简书
+iOS -调试工具Instruments使用总结 - 麦芽呀~ - 博客园
+3.6 Theos：越狱程序开发框架 | iOS 安全 Wiki
+iPhone XS Gets Reviewed - A12 Bionic Chipset Being Praised as Being Nearly as Fast as a Desktop Computer
+minicap
+STF 框架之 minicap 工具 · TesterHome
+STF之minicap - 知乎
+python+minicap的使用 - 梦中琴歌 - 博客园
+
+https://www.baidu.com/
+http://www.google.cn/
+http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform/performance_power/performance/tools
+http://yun.hihonor.com/eflow/form/detail?startWorkflowCode=TEST_123&return=%2Feflow%2Fapplication%2Fitanquanquanxian%2Fapplication-list%2FITSOC%3FparentId%3Dff8080817c88a75f017cc5891b1165c3%26code%3DITSOC%26openMode%26pcUrl%26queryCode%3D%26iframeAction%3Dadd
+http://mbs.hihonor.com/ndas/#!ndas/signed/notSignedAgreementList.html?agreementId=516
+https://w3.hihonor.com/kms/sys/attachment/sys_att_main/sysAttMain.do?method=view&fdId=184232ebad4f1949f95846e4c18947f0
+http://cmp.ipd.hihonor.com/view/#/group/index
+http://mda.hihonor.com/Windchill/app/#ptc1/tcomp/infoPage?oid=OR%3Awt.doc.WTDocument%3A14179044105&u8=1
+https://www.hihonor.com/cn/shop/member/enterprise?_t=1652412335594
+http://ipr.hihonor.com/patent/txn777777.do
+http://ione.ipd.hihonor.com/tcloud/main/#/req
+https://w3.hihonor.com/next/#/
+http://betaclub.hihonor.com/flight/platform/#/betaPending/betaNewQuestion
+http://betaclub.hihonor.com/flight/platform/#/quesDetail?quesId=2101773605
+https://dts.ipd.hihonor.com/DTSPortal/workspace
+http://codesearch.rnd.hihonor.com/#/codeSearch
+http://search.cde.hihonor.com/genericservice/search
+http://cida.ipd.hihonor.com/homepage
+http://engdesk.cde.hihonor.com/manager#/home/fontPage
+http://integrate-citutestdesk.rnd.hihonor.com/CituTestDeskCommon/login
+http://cmc.cloudartifact.dragon.tools.hihonor.com/artifactory/x-vmpplus-artifacts/vmp/beijing/
+http://times.ipd.hihonor.com/home
+https://hr.hihonor.com/shr/dynamic.do?uipk=shr.perself.homepage&inFrame=true&blank=true
+https://hr.hihonor.com/shr/dynamic.do?uipk=com.kingdee.shr.perfweb.app.perfportal.core&inFrame=true&fromHeader=true&serviceId=fUjSqQK1RouZaEJUI2jH5vI9KRA%3D
+http://erp.hihonor.com/?formId=pc_main_console
+http://gameperceptio.rnd.hihonor.com/gameperceptio/main
+https://analytics.zhihuiya.com/?errcode=39999
+http://10.114.70.28:82/performance/
+http://gitlab-y.ipd.hihonor.com/
+http://10.235.10.203/html/src/
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/2106
+http://10.235.200.130:8080/redmine/issues/741?tab=history
+http://10.235.200.130:8080/redmine/issues/2106
+http://10.235.200.130:8080/redmine/issues/419
+http://10.235.200.130:8080/redmine/projects/magic-ui-4-1
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/7655
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/10758
+http://ssreq.rnd.hihonor.com:8080/redmine/projects/magic-ui-6-0/issues/gantt?utf8=%E2%9C%93&set_filter=1&gantt=1&f%5B%5D=status_id&op%5Bstatus_id%5D=o&f%5B%5D=tracker_id&op%5Btracker_id%5D=%3D&v%5Btracker_id%5D%5B%5D=5&f%5B%5D=cf_42&op%5Bcf_42%5D=%3D&v%5Bcf_42%5D%5B%5D=OS+TDT-DFX&f%5B%5D=&query%5Bdraw_selected_columns%5D=0&query%5Bdraw_relations%5D=0&query%5Bdraw_relations%5D=1&query%5Bdraw_progress_line%5D=0&months=6&month=8&year=2021&zoom=2
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/8508
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/6827
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/16364
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/15769
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/17190
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/6926
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/11517
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/9907
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/8444
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/8983
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/10060
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/11196
+http://ssreq.rnd.hihonor.com:8080/redmine/issues/12133
+http://ssreq.rnd.hihonor.com:8080/redmine/projects/magic-ui-6-1/issues?utf8=%E2%9C%93&set_filter=1&sort=id%3Adesc&f%5B%5D=status_id&op%5Bstatus_id%5D=o&f%5B%5D=tracker_id&op%5Btracker_id%5D=%3D&v%5Btracker_id%5D%5B%5D=4&f%5B%5D=cf_42&op%5Bcf_42%5D=%3D&v%5Bcf_42%5D%5B%5D=OS+TDT-%E6%80%A7%E8%83%BD&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=parent&c%5B%5D=subject&c%5B%5D=cf_42&c%5B%5D=fixed_version&c%5B%5D=assigned_to&c%5B%5D=category&c%5B%5D=cf_7&group_by=&t%5B%5D=
+https://welink.huaweicloud.com/km/#/medium/cms/community/575369083643043840/blogs/593691611368251392?sid=575403948607778816
+http://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdTabId=17cef6eb5a1a19a94d5db1447a9accb6&fdId=17de662df17640b92e5d7a5485eab089&s_css=default
+https://welink.huaweicloud.com/km/#/medium/cms/community/563551670206750720/blogs/620708150274453504?sid=563551670290636800
+https://welink.huaweicloud.com/official-account/#/articles/91320?content_type=1
+https://welink.huaweicloud.com/km/#/medium/cms/community/565236235266723840/blogs?sid=565236235358998528
+https://welink.huaweicloud.com/km/#/medium/cms/community/555161414063378432/blogs/555212914466766848?sid=555161415392972800
+https://welink.huaweicloud.com/official-account/#/articles/90543?content_type=1
+https://welink.huaweicloud.com/km/#/medium/cms/home
+https://welink.huaweicloud.com/km/#/medium/cms/community/555161414063378432/blogs?sid=555161415392972800
+https://welink.huaweicloud.com/km/#/medium/cms/community/543135873454055424/blogs/558023304066142208?sid=543135873571495936
+https://welink.huaweicloud.com/km/#/medium/cms/community/565264947735465984/blogs/573311146955870208?sid=565264947827740672
+http://tsmp.ipd.hihonor.com/tsmp/#!har/home.html
+https://space.welink.huaweicloud.com/#teamspaceFile/1/290/10055944
+https://cloud.tencent.com/developer/article/1442444
+https://software.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/methodologies/top-down-microarchitecture-analysis-method.html
+https://blog.csdn.net/weixin_30235225/article/details/102054124
+https://blog.csdn.net/weixin_30235225/article/details/102054130
+https://www.cnblogs.com/lingjiajun/p/12317090.html
+https://blog.csdn.net/feelabclihu/article/details/113787679
+https://blog.csdn.net/xiaoqiaoq0/article/details/107135747/
+http://newosxbook.com/articles/MemoryPressure.html
+https://zhuanlan.zhihu.com/p/235620563
+https://unixism.net/2019/08/linux-pressure-stall-information-psi-by-example/#:~:text=Linux%20Pressure%20Stall%20Information%20%28PSI%29%20Out%20to%20address,pressure%20builds%20up%20within%20a%20specified%20time%20window.
+http://10.118.16.111:4000/%E9%87%8D%E5%BB%BA/01_zram/ZRAM.html
+https://blog.csdn.net/u013934107/article/details/116304534
+https://www.jianshu.com/p/cf4455021fd5
+https://baijiahao.baidu.com/s?id=1681029323651584664&wfr=spider&for=pc
+https://source.android.google.cn/devices/graphics?hl=zh-cn
+https://blog.csdn.net/weixin_34041003/article/details/91430203
+https://vulkan-tutorial.com/
+https://cloud.tencent.com/developer/article/1353112
+https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdTabId=17c33bb87130752c7d2c3394740acd1a&fdId=651512809305550848&s_css=default
+https://blog.csdn.net/don_chiang709/article/details/92628623
+http://qinms.com/webapp/curvefit/cf.aspx
+https://www.xiazaiba.com/dl/1292.html
+https://www.cnblogs.com/pureEve/p/6546280.html
+https://welink.huaweicloud.com/km/#/medium/cms/community/564911092606722048/blogs/567871070388903936?sid=564911092690608128
+https://www.bilibili.com/video/BV1Et4y1r7Eu?p=1&share_medium=android&share_plat=android&share_source=COPY&share_tag=s_i&timestamp=1610081635&unique_k=UiqOVD
+https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php
+http://finance.sina.com.cn/tech/2021-01-22/doc-ikftpnny0624224.shtml
+https://welink.huaweicloud.com/km/#/medium/cms/blogs/585968019896930304
+https://blog.csdn.net/qq_27061049/article/details/91393270
+https://www.jianshu.com/p/ee027ed53724
+http://10.235.10.203:4000/chapter1/
+https://www.kernel.org/doc/html/v5.3/admin-guide/blockdev/zram.html
+https://blog.csdn.net/weixin_42390946/article/details/112984623
+https://welink.huaweicloud.com/km/#/medium/cms/community/564911092606722048/blogs?sid=564911092690608128&categoryid=45252&pid=0
+http://rnd-digital.heds.hihonor.com/datamanager/index.html#/post/index/971?id=971
+https://linus.blog.csdn.net/article/details/100570446?utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-baidujs-2.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-baidujs-2.nonecase
+http://gityuan.com/2016/04/23/kill_process_case/
+https://welink.huaweicloud.com/km/#/medium/cms/community/575369083643043840/blogs/585988180825546752?sid=575369083747901440
+https://dontkillmyapp.com/huawei
+http://www.antutu.com/ranking/rank3.htm
+file://10.76.104.20/Software/%E6%B8%85%E5%8D%95/
+https://zhuanlan.zhihu.com/p/20031427?columnSlug=cheerfox#!
+https://welink.huaweicloud.com/km/#/medium/cms/blogs/576203527598592000
+https://www.bilibili.com/video/BV1j54y157F2?p=1&share_medium=android&share_plat=android&share_source=COPY&share_tag=s_i&timestamp=1622985167&unique_k=2nhLpk
+https://www.cnbeta.com/articles/tech/1136147.htm
+https://android.stackexchange.com/questions/17572/how-do-i-increase-the-size-of-logcat-buffers
+https://jingyan.baidu.com/article/3ea514893ea86612e61bba86.html
+https://blog.csdn.net/cadi2011/article/details/106057387
+https://blog.csdn.net/feelabclihu/article/details/111714164
+https://welink.huaweicloud.com/official-account/#/articles/690958?content_type=1&amp;code=($code)
+https://welink.huaweicloud.com/km/#/medium/cms/community/565236235266723840/blogs/588910426154586112
+https://androidperformance.com/2019/10/22/Android-Choreographer/
+http://mgit-tm.ipd.hihonor.com/#/c/507007/
+https://stackoverflow.com/questions/3873659/android-how-can-i-get-the-current-foreground-activity-from-a-service
+https://welink.huaweicloud.com/km/#/medium/cms/community/543135873454055424/blogs/566433295659720704?sid=566429340984709120
+https://www.mydrivers.com/zhuanti/tianti/01/
+https://github.com/DeviceFarmer/minicap/issues/41
+https://github.com/DeviceFarmer/minicap
+https://github.com/DeviceFarmer
+http://androidxref.com/
+https://github.com/android
+http://mgit-tm.rnd.hihonor.com/#/q/status:open
+http://10.235.129.112:8080/#/q/status:open
+http://peksvn01.rnd.hihonor.com:6801/svn/XProject/
+http://10.235.129.112:8080/#/admin/projects/?filter=perf_incu
+http://10.114.70.28:82/
+https://github.com/google/perfetto
+http://10.163.66.83:82/
+http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform
+https://ui.perfetto.dev/#!/
+http://perfetto.rnd.hihonor.com/
+https://perfetto.dev/
+http://10.114.157.208:10101/
+edge://tracing/
+https://mm.edrawsoft.cn/create
+https://perfdog.qq.com/article_detail?id=10089&issue_id=0&plat_id=1
+https://nowjava.com/article/31452
+https://figmachina.com/
+https://app.mockplus.cn/team/jcoqoiedus?type=getPro
+https://app.mockplus.cn/rp/editor/1ekA1zvlHLk8/cxryHKdmL
+https://www.jianshu.com/p/48b822e10453
+https://www.youtube.com/playlist?list=PLWz5rJ2EKKc-xjSI-rWn9SViXivBhQUnp
+https://github.com/Cartucho/android-touch-record-replay
+https://github.com/tyaoytao/AutoAndroid
+https://github.com/zhao8445/PerfCat
+https://baijiahao.baidu.com/s?id=1665933096817235451&wfr=spider&for=pc
+http://scmp-endecryption.rnd.hihonor.com:8086/html/src/
+https://perfetto.dev/docs/analysis/trace-processor
+https://www.cnblogs.com/hogwarts/p/15984676.html
+https://www.site24x7.com/learn/linux/uptime.html#:~:text=Introduction%20to%20Linux%20Uptime%201%20Using%20the%20uptime,need%20for%20tracking%20%2Fproc%2Fuptime%20...%204%20Conclusion%20
+https://www.jianshu.com/p/52330c620399
+https://www.cnblogs.com/zzcperf/p/14008147.html
+https://github.com/microsoft/SARA
+https://www.msra.cn/zh-cn/news/features/sara
+https://blog.csdn.net/zuoyu55/article/details/7712214
+http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform/performance_power/performance/perfbee/perfbee
+https://pythonspot.com/pyqt5-signals-and-slots/
+https://pythonspot.com/pyqt5/
+https://blog.csdn.net/qq_39295354/article/details/104036697
+https://blog.csdn.net/jia666666/article/details/81701176
+https://pynative.com/python-sqlite-blob-insert-and-retrieve-digital-data/
+https://pynative.com/python-sqlite/#h-create-sqlite-table-from-python
+https://pynative.com/python-uuid-module-to-generate-universally-unique-identifiers/
+https://testerhome.com/topics/2232
+https://wiki.wxpython.org/AnotherTutorial
+https://wiki.wxpython.org/Another%20tutorial%20%28Phoenix%29
+https://github.com/wxFormBuilder/wxFormBuilder/releases
+https://www.eefocus.com/embedded/460693
+https://www.imooc.com/article/37019
+http://gitlab-y.ipd.hihonor.com/lab_sw_test/oschipplatform/performance_power/performance/tools/perfbee2
+https://blog.csdn.net/qq_37887537/article/details/95589262
+https://perfdog.qq.com/article_detail?id=10081&issue_id=0&plat_id=1
+https://perfdog.qq.com/article_detail?id=10162&issue_id=0&plat_id=1
+https://blog.csdn.net/freeking101/article/details/107881979
+https://zhuanlan.zhihu.com/p/156700381
+https://blog.csdn.net/weixin_46409629/article/details/127489372
+https://www.mit.edu/afs.new/sipb/project/android/docs/reference/android/opengl/GLSurfaceView.html#setDebugFlags(int)
+https://blog.csdn.net/u013135085/article/details/81287292
+https://blog.csdn.net/TuGeLe/article/details/79199119?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-1-79199119-blog-53736431.pc_relevant_default&spm=1001.2101.3001.4242.2&utm_relevant_index=4
+https://blog.csdn.net/TuGeLe/article/details/79199161
+http://w3.hihonor.com/kms/sns/ispace/sns_ispace_message/snsIspaceMessage.do?method=viewDetail&fdId=17d2c9e54502c0fe02cd0fb446e93602
+https://zhuanlan.zhihu.com/p/142792393
+http://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=17fdfbe3dab953ee207371947709ac86
+https://perfetto.dev/docs/data-sources/frametimeline
+https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=182e8830c57f98bb158677b48e6ac8e6
+https://www.zhihu.com/question/376587381
+https://www.zhihu.com/question/431138856
+https://space.welink.huaweicloud.com/v/2a84a4bf80945219fd7826b0404450a2?type=1
+https://tesseract-ocr.github.io/tessdoc/Home.html
+https://digi.bib.uni-mannheim.de/tesseract/
+https://github.com/UB-Mannheim/tesseract/wiki
+https://tesseract-ocr.github.io/tessdoc/Downloads.html
+https://blog.csdn.net/weixin_34254083/article/details/116882182
+https://source.android.com/docs/core/architecture/kernel/bpf?hl=zh-cn
+https://www.brendangregg.com/ebpf.html
+https://source.android.google.cn/docs/core?hl=zh-cn
+https://www.bylinzi.com/blog-list/
+https://www.jianshu.com/p/8b3cb9cc41bd
+https://wetest.qq.com/documents/detail/perfdog/QDG1npkK
+https://developer.android.com/topic/performance/benchmarking/microbenchmark-overview
+https://developer.android.com/topic/performance/benchmarking/benchmarking-overview
+https://mp.weixin.qq.com/s/tuCg9BIkTgnwOinS10rVjg
+https://www.bilibili.com/video/BV1q7411F7KL/?uid=425631713734313146374B4C
+https://blog.csdn.net/u013613650/article/details/120551929
+https://blog.csdn.net/hl09083253cy/article/details/78418809
+https://www.bilibili.com/video/BV1rr4y1C7Nz?spm_id_from=333.880.my_history.page.click
+http://www.uml.org.cn/test/202003181.asp
+https://zhuanlan.zhihu.com/p/44864987
+https://blog.csdn.net/was172/article/details/99705855
+https://github.com/Genymobile/scrcpy
+http://gitlab-y.ipd.hihonor.com/z00013389/performance_Beta/-/issues
+https://blog.csdn.net/yeshennet/article/details/78667777
+https://cn.bing.com/search?q=Bugly&cvid=28f21f2ef2b2450aaf30242d2ed5953f&aqs=edge..69i57j0l6.3664j0j4&pglt=2081&FORM=ANAB01&PC=U531
+https://zetcode.com/gui/pyqt5/
+https://www.androidperformance.com/2018/05/07/Android-performance-optimization-skills-and-tools/
+https://developer.harmonyos.com/cn/docs/documentation/doc-guides/app-performance-testing-0000001182393201
+https://juejin.cn/post/6844903975142047758
+https://github.com/zhengcx/MethodTraceMan
+https://juejin.cn/post/6844903601060462605
+https://github.com/AirtestProject/Airtest/tree/master/airtest/core/android/static/stf_libs
+https://www.bankmycell.com/blog/smartphone-addiction/#chapter2
+https://apm.umeng.com/platform/5f6d566180455950e496e0e7/error_analysis/pa
+http://performance-desk.rnd.hihonor.com/protesterdesktop/?dXNlckluZm89eyJtb2RlbEluZm9zIjpbImNhbWVyYV9tZW1vcnkiLCJjYWNoZV9tb2RlbCIsImJhc2VfbGluZV9tYW5hZ2VyIiwiYmV0YV90ZXN0X21hbmFnZXIiLCJmcl9hbmRyb2lkX2V2YWx1YXRpb24iLCIwMW5ldF9ldmFsdWF0aW9uIiwiY2hpcF9vcGVuX3BkZl9ldmFsdWF0aW9uIiwiY29ubmVjdF9ldmFsdWF0aW9uIiwic21hbGxfd2hpdGVfZXZhbHVhdGlvbiIsImx1X2RhX3NoaV9ldmFsdWF0aW9uIiwibWlkX21vYmlsZV9ldmFsdWF0aW9uIiwiaW50ZWdyYXRlZF9yYXRlIiwiZHluYW1pY19zbW9vdGgiLCJhcHBfc3RhcnR1cCIsInJ1bl9zY29yZV9ldmFsdWF0aW9uIiwiZ2FtZV9zdGFydHVwIiwic3RhYmxlX3Ntb290aCIsImJvb3RfbWVtb3J5IiwiZmxpbmdfZnJhbWUiLCJzdXBlcl9hcHAiLCJrZWVwX2FsaXZlX21vZGVsIiwiY29tcG9uZW50X2R5bmFtaWMiLCJyYWRpb19iYXNlbGluZSIsInJlc2lkZW50X21lbW9yeSIsImR5bmFtaWNfa3BpIiwic3RhdGljX2twaSIsIm92ZXJhbGxfcmVwb3J0IiwicnVubmluZ19zY29yZSAiLCJ3cm9uZ19raWxsIiwiYmV0YV9xdWVzdGlvbiIsImFnaW5nX3Rlc3QgIiwiZHluYW1pY19tZW1vcnkgIiwiY29udGludWFsX3N0YXJ0aW5nIiwicGVyZm9ybWFuY2VfcGFub3JhbWEiLCJwZXJmb3JtYW5jZV9wYW5vcmFtYSJdLCJ3M0FjY291bnQiOiJkMDAwMTQwNTUifQ==#/
+http://ocean.hihonor.com/datalab#/
+http://ocean.hihonor.com/datalab/#/
+http://hummingbird.rnd.hihonor.com/hummingbird/main
+http://10.144.1.193/dubai_db_visual/index.php/main/index
+http://ocean.hihonor.com:48080/eventList?file_id=MagicUI5.0_MAIN_0&menuFlag=modifyDft&systemType=EMUI&firstLevelDirectory=MagicUI5.0&secondLevelDirectory=MAIN
+https://welink.huaweicloud.com/km/#/medium/cms/blogs/582349101770223616
+http://10.144.1.193/dubai_db_visual/index.php/main/dubai_db?json_file=__dubai_db_60b9e28fcbef8.json&file_name=__dubai_db_60b9e28e1adc3.db
+http://ocean.hihonor.com/aresOceanCom/#report=/APR/ThridAPP?menuid=apr_ThridApp&event_id=
+http://ocean.hihonor.com:48080/eventDetail?realm=902&file_id=MagicUI5.0_MAIN_0&systemType=EMUI&event_id=902010000&record_id=&merginFlag=0&version_num=202108180000&firstLevelDirectory=undefined&secondLevelDirectory=undefined&classification=%E5%BA%94%E7%94%A8%E4%B8%A2%E5%B8%A7
+http://ocean.hihonor.com:48080/eventList?file_id=MagicUI6.0_MAIN_0&menuFlag=modifyDft&systemType=EMUI&firstLevelDirectory=MagicUI6.0&secondLevelDirectory=MAIN
+https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=17f6c6cdc4479b91976413641a6ac582&s_css=default
+https://blog.csdn.net/pzm1993/article/details/77926373
+https://juejin.cn/post/7021082548985921567
+https://www.zhihu.com/question/291779390
+https://space.welink.huaweicloud.com/v/c8188621f4e3e8a652edbf917895d467?type=1
+https://source.android.google.cn/devices/graphics/tracing-win-transitions?hl=zh-cn
+http://cde.hihonor.com/versionManage/iteration?projectId=b68dc3cac01b4fd6aaabaeb5938177989820&tabIndex=b68dc3cac01b4fd6aaabaeb5938177989820
+https://space.welink.huaweicloud.com/v/4576bddb6d06e54525344b8be8bf254f?type=1
+https://space.welink.huaweicloud.com/v/2adc444184bf782b0a9cb42c858a9e6d?type=0
+https://www.latexlive.com/
+https://space.welink.huaweicloud.com/v/99cd387b7e6b88c2b4906faef591d9f4?type=1
+https://space.welink.huaweicloud.com/v/0f63c0937135a80f7db146de526a10a0?type=1
+https://space.welink.huaweicloud.com/v/b32fe0c9f71f587dcdc73ea2b3e74239?type=1
+https://space.welink.huaweicloud.com/v/85891eca778192263d6883df612f2aa0?type=1
+https://space.welink.huaweicloud.com/v/d06a577e45c28528a27d98e37f51d797?type=1
+https://space.welink.huaweicloud.com/v/bf3371222fd6fe41c80b5d4b8812c1fe?type=1
+https://space.welink.huaweicloud.com/v/c042298243afaedde18fbb5c29d7f762?type=1
+https://space.welink.huaweicloud.com/v/38cbb3367cbb239d92b348439f7bf5bb?type=0
+https://space.welink.huaweicloud.com/v/31ae7f427ad0cdfcdc15f7ccf0f0b39e?type=1
+https://space.welink.huaweicloud.com/v/b557ffc560bd15768e667e2c0575ebfd?type=1
+https://space.welink.huaweicloud.com/v/09541b6ca19207c76f0ac0819d593256?type=1
+https://space.welink.huaweicloud.com/v/9b7db499ab0c697561aa5c264e9d7b8c?type=1
+https://space.welink.huaweicloud.com/v/0d9e01fcd1fd25bd2d50d1c645255279?type=1
+https://space.welink.huaweicloud.com/v/ca149328e5a0478c60c5ee315256e03d?type=1
+https://space.welink.huaweicloud.com/v/137fef7ea1aa9b58637bf76317ee4dfc?type=1
+https://space.welink.huaweicloud.com/v/2e5e432144fff0c62df64122bf6b926a?type=1
+https://space.welink.huaweicloud.com/v/9de0e6ad5a2180b1f7f5e8518d23a6ba?type=1
+https://space.welink.huaweicloud.com/v/54c51d2121b2f9f81ece4a16bf0dad39?type=1
+https://space.welink.huaweicloud.com/v/e6d53a5c7ad59586de3a9af40c23b1ed?type=1
+https://space.welink.huaweicloud.com/v/de49d62ed6a8ae0dcd8942e865a8fe43?type=1
+https://space.welink.huaweicloud.com/v/1adf6ab0d5e922da42e0e31a7ab3c07e?type=1
+https://space.welink.huaweicloud.com/v/a83393973da658cc9923f235371ac0ce?type=1
+https://space.welink.huaweicloud.com/v/e46bcf52501cbbb0f8b528cd2b01ae6a?type=1
+https://space.welink.huaweicloud.com/v/6d599bc78017688753eb9fb2f9c860c7?type=1
+https://space.welink.huaweicloud.com/v/f4048b1285c2eb01cef4da2f275d8416?type=1
+https://space.welink.huaweicloud.com/v/980f42805e1e76d6bf5083d06af4be43?type=1
+https://space.welink.huaweicloud.com/v/44f9089c22509a1873ec0ad490367cfc?type=1
+https://space.welink.huaweicloud.com/v/6dfc7ce522fef6289f3fa30992c79245?type=1
+https://space.welink.huaweicloud.com/v/3a036e1cb45b2fa99b8a56dbfe131836?type=1
+https://space.welink.huaweicloud.com/v/b062f30106a31aa240c972a4ae6ccda3?type=1
+https://space.welink.huaweicloud.com/v/72894b9da3b128b0b9448ff05e42bce5?type=1
+https://space.welink.huaweicloud.com/v/3ef7117f3ff2a3e7f707aeb1b20621a2?type=1
+https://space.welink.huaweicloud.com/v/a7aaa04217948ac86395a37f8a39e9bd?type=1
+https://space.welink.huaweicloud.com/v/cc458e07ba3062de8eb7056579d6d840?type=1
+https://space.welink.huaweicloud.com/v/990f31c9807722fb4cea29d2f94a1fcc?type=1
+https://space.welink.huaweicloud.com/v/48324a8753fc8e8a9350051e8f34e4e7?type=1
+https://space.welink.huaweicloud.com/v/e141a033904eb29aa45880e49e85e6ac?type=1
+https://space.welink.huaweicloud.com/v/631a25d0a1044a6833dfb18521a8a14f?type=1
+https://space.welink.huaweicloud.com/v/5ba16c95e158c18e5c0048266f9c0724?type=1
+https://space.welink.huaweicloud.com/v/acb23c468d9667a97084da232e885825?type=1
+https://space.welink.huaweicloud.com/v/11f3b6326d3c1d6262af9b13c114a280?type=1
+https://space.welink.huaweicloud.com/v/e89278ee80525fa310e6525f866f4ace?type=1
+https://w3c.github.io/perf-timing-primer/
+https://ahrefs.com/blog/zh/core-web-vitals/
+https://blog.csdn.net/wy5761/article/details/39522237
+https://www.jianshu.com/p/ca6cdc825ad3
+https://zhuanlan.zhihu.com/p/74812069
+https://blog.csdn.net/YiBiShenGong/article/details/48396085
+https://www.geeksforgeeks.org/automate-the-conversion-from-python2-to-python3/
+http://www.softwareishard.com/har/viewer/
+http://www.softwareishard.com/blog/har-viewer/
+https://www.androidtcpdump.com/android-tcpdump/downloads64bit
+https://www.androidtcpdump.com/android-tcpdump/downloads
+https://juejin.cn/post/7054521713748344869
+https://www.jianshu.com/p/e8eeec4e8d71
+https://github.com/addyosmani/timing.js/
+https://www.cnblogs.com/s-xq/p/6700996.html
+https://developer.android.com/reference/android/webkit/WebViewClient
+https://cloud.tencent.com/developer/article/1038767
+https://tech.meituan.com/2017/06/09/webviewperf.html
+https://blog.csdn.net/Cloud_Huan/article/details/64923138
+https://juejin.cn/post/6844903458038874125
+https://blog.csdn.net/u010698107/article/details/119492403
+https://www.ipadforums.net/threads/show-touch-points.25071/
+https://apple.stackexchange.com/questions/203044/enable-touch-indicator-for-ios-app-demo-video-recording
+https://medium.com/macoclock/how-to-show-touches-on-ios-device-e0d9f00cc6f5
+https://www.jianshu.com/p/a1d075b3472c
+https://testerhome.com/topics/27159
+https://help.apple.com/instruments/mac/current/#/dev44b2b437
+https://developer.apple.com/documentation/xcode-release-notes/xcode-12-release-notes
+https://developer.apple.com/forums/
+https://keith.github.io/xcode-man-pages/xctrace.1.html
+https://zhuanlan.zhihu.com/p/25110056
+https://www.jianshu.com/p/37d74f96062a
+https://www.cnblogs.com/yangykaifa/p/7371763.html
+https://www.jianshu.com/p/cb0314b72883
+https://www.jianshu.com/p/0755cd09f963
+https://www.cnblogs.com/qiyiyifan/p/13652493.html
+https://wizardforcel.gitbooks.io/ios-sec-wiki/content/chapter3/issue3-6.html
+https://wccftech.com/iphone-xs-a12-bionic-as-fast-as-desktop-computer/
+https://testerhome.com/topics/3115
+https://zhuanlan.zhihu.com/p/110572476
+https://www.cnblogs.com/qiangayz/p/9580389.html
+https://w3.hihonor.com/kms/sns/topic/sns_topic_main/snsTopicMain.do?method=view&fdId=17d5bdcdd496673d0ed06c44feb8dc5d
+https://w3.hihonor.com/kms/sys/attachment/sys_att_main/sysAttMain.do?method=view&fdId=17d69d8d8963219751850f347fabac83
