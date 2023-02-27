@@ -181,76 +181,14 @@ GitHub - zhengcx/MethodTraceMan: 用于快速找到高耗时方法，定位解�
 Android 流畅度检测原理简析 - 掘金
 Airtest/airtest/core/android/static/stf_libs at master · AirtestProject/Airtest · GitHub
 50+ Smartphone Addiction Statistics & Cell Phone Usage (2022)
-大数据雷达
-友盟+ 应用性能监控平台 U-APM
-性能看板
-统一数据查询平台
-统一数据查询平台
-HummingBird System
-DUBAI.db可视化网站
-编码管理
-ocean大数据网站 FAQ - 博客 - WeLink 知识
-DUBAI.db可视化网站 - 88YITjpao$EJsrJnSOuY9pOdmX0EUMMGL4cdjB46Axo=
-APR稳定性
-编码详情管理
-编码管理
-magicui7.0
-Magic OS 7.0相关信息
+
 (11条消息) Android动画之Interpolator(插值器)_M-Ellen的博客-CSDN博客_android interpolator
 Android WMS动画系统初探(一) - 掘金
 为什么 iOS 的过渡动画看起来很舒服？ - 知乎
 动效和流畅性专项-V0.1-20220125.xlsx
 跟踪窗口转换  |  Android 开源项目  |  Android Open Source Project
-iOne-产品需求管理
-CDE
-在线Excel
-2023性能测试体系v1.0.xlsx
-09-ANN-故障机分析汇报模板V2.2-性能.xlsx
+
 在线LaTeX公式编辑器-编辑器
-7.0测试黑花闪测试问题跟踪.xlsx
-大内存诉求收集.xlsx
-徐梦遥11.28.xlsx
-内存场景化测试设计v1.0.xlsx
-2022年周末加班收集v1.0.xlsx
-舆情工单nps等问题场景梳理.xlsx
-09-SHF-故障机分析汇报模板V2.2-性能.xlsx
-【模板】2023年参加外部展会相关预算申报.xlsx
-AI预加载特性事务跟踪.xlsx
-magicOS7.0发布.xlsx
-PGT总体测试策略_V0.1--软件相关.xlsx
-7.0 性能BETA问题单.xlsx
-解决方案测试部重点工作计划（对齐能力路标）-20220718(1).xlsx
-竞争力场景测试设计.xlsx
-鸿蒙对比测试-经典用例--因子测试-0827.xlsx
-7.0 性能BETA问题单及大数据分析.xlsx
-整机性能体验测试报告模板v0.4.xlsx
-场景化因子性能测试设计v1.0.xlsx
-性能公关事项跟踪.xlsx
-FRI-TR4A-性能领域测试报告(例行更新).xlsx
-荣耀 产品（手机平板）整机性能体验测试标准_海外用例指标梳理.xlsx
-荣耀 产品（手机平板）整机性能体验测试标准V1.0_归档.xlsx
-荣耀 产品（手机平板）整机性能体验测试标准V1.0.xlsx
-解决方案测试部重点工作计划（对齐能力路标）-2022.xlsx
-SDY-AN00 6.1.0.105性能数据汇总.xlsx
-8550芯片适配相关领域需求汇总.xlsx
-MagicUI解决方案特性在各产品落地情况v1.0 汇总.xlsx
-响应时延人因标准建设.xlsx
-Magic4NPS改进问题跟踪 软件性能.xlsm
-导入专项质量标准.xlsx
-Magico OS用户场景体验测试策略&方案.xlsx
-内容加载跟踪表.xlsx
-MagicOS 7.0 测试设计计划.xlsx
-性能全景图---6.0.1SHF测试.xlsx
-大桌面流畅验收梳理.xlsx
-MagicUI7.0故障树-V1.1 - svn (多设备协同).xlsx
-MagicOS 7.0特性树v1.0.xlsx
-动效和流畅性专项-7.0SR对应及进展.xlsx
-性能功耗重点工作-0223-V1.3.xlsx
-折叠屏特有性能测试梳理v1.0.xlsx
-MagicOS7.0解决方案测试风险跟踪.xlsx
-软件测试部重点工作计划里程碑-2022年.xlsx
-性能全景图---持续更新.xlsx
-动效和流畅性专项-V1.4.xlsx
 H5测试
 A Primer for Web Performance Timing APIs
 什么是 Core Web Vitals（核心页面指标）以及如何改进它们
